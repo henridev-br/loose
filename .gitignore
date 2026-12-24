@@ -1,0 +1,18 @@
+# Segredos locais (NUNCA subir pro GitHub)
+.env
+
+# Java / Spring Boot (gerados na compilação)
+target/
+build/
+*.class
+*.jar
+
+# React / Node (pacotes pesados e build)
+node_modules/
+dist/
+
+# Configurações pessoais do editor e SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
